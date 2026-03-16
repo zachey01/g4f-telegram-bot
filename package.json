@@ -13,6 +13,6 @@
   "dependencies": {
     "g4f": "^1.4.5",
     "node-telegram-bot-api": "^0.67.0",
-    "sqlite3": "^5.1.7"
+    "sqlite3": "^6.0.1"
   }
 }
